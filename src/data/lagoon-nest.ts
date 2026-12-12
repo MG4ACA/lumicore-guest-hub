@@ -40,7 +40,8 @@ export const lagoonNest: Property = {
     {
       id: 'dinner',
       name: 'Lagoon Dinner',
-      description: 'Home-cooked coastal seafood curry and seasonal specialties served under the stars.',
+      description:
+        'Home-cooked coastal seafood curry and seasonal specialties served under the stars.',
       priceNote: 'From LKR 3,000 (sample)',
       image: '/images/lagoon-nest/dinner.jpg',
     },
@@ -54,14 +55,16 @@ export const lagoonNest: Property = {
     {
       id: 'airport',
       name: 'Airport Transfer',
-      description: 'Comfortable air-conditioned private transfer to or from Bandaranaike International Airport.',
+      description:
+        'Comfortable air-conditioned private transfer to or from Bandaranaike International Airport.',
       priceNote: 'From LKR 4,500 (sample)',
       image: '/images/lagoon-nest/airport.jpg',
     },
     {
       id: 'lagoon-tour',
       name: 'Lagoon Boat Tour',
-      description: 'A serene boat safari exploring local mangroves, birdlife, and coastal waterways.',
+      description:
+        'A serene boat safari exploring local mangroves, birdlife, and coastal waterways.',
       priceNote: 'From LKR 5,000 (sample)',
       image: '/images/lagoon-nest/lagoon-tour.jpg',
     },
@@ -71,7 +74,8 @@ export const lagoonNest: Property = {
       id: 'beach',
       name: 'Negombo Beach',
       category: 'Attraction',
-      description: 'Golden sandy shores ideal for sunset walks, sea breezes, and relaxing by the ocean.',
+      description:
+        'Golden sandy shores ideal for sunset walks, sea breezes, and relaxing by the ocean.',
       image: '/images/lagoon-nest/beach.jpg',
       mapQuery: 'Negombo Beach',
     },
@@ -79,7 +83,8 @@ export const lagoonNest: Property = {
       id: 'canal',
       name: 'Hamilton Canal Negombo',
       category: 'Activity',
-      description: 'A historic Dutch-era waterway perfect for leisurely kayak rides and scenic strolls.',
+      description:
+        'A historic Dutch-era waterway perfect for leisurely kayak rides and scenic strolls.',
       image: '/images/lagoon-nest/canal.jpg',
       mapQuery: 'Hamilton Canal Negombo',
     },
@@ -87,7 +92,8 @@ export const lagoonNest: Property = {
       id: 'fish-market',
       name: 'Negombo Fish Market',
       category: 'Food',
-      description: 'Vibrant and authentic market offering fresh daily catches right off the fishing boats.',
+      description:
+        'Vibrant and authentic market offering fresh daily catches right off the fishing boats.',
       image: '/images/lagoon-nest/fish-market.jpg',
       mapQuery: 'Negombo Fish Market',
     },

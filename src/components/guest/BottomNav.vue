@@ -1,17 +1,19 @@
 <template>
-  <nav
-    class="fixed bottom-0 left-0 right-0 z-50 flex h-16 items-center justify-around border-t border-sand bg-surface px-safe-pb"
-  >
-    <RouterLink
-      v-for="item in navItems"
-      :key="item.path"
-      :to="{ path: `/p/${property?.slug}/${item.path}`, query: route.query }"
-      class="flex flex-col items-center gap-1 text-[10px] font-medium text-muted transition-colors"
-      :class="{ 'text-[var(--color-brand)]': isActive(item.path) }"
-    >
-      <i :class="['pi', item.icon, 'text-xl']"></i>
-      {{ item.label }}
-    </RouterLink>
+  <nav class="fixed bottom-0 left-0 right-0 z-50 border-t border-sand bg-surface px-safe-pb">
+    <div class="mx-auto flex h-16 max-w-md items-center justify-around">
+      <RouterLink
+        v-for="item in navItems"
+        :key="item.path"
+        :to="{ path: `/p/${property?.slug}/${item.path}`, query: route.query }"
+        class="flex flex-col items-center gap-1 text-[10px] font-medium transition-colors outline-none focus-visible:ring-2 focus-visible:ring-brand"
+        :class="[
+          isActive(item.path) ? 'font-bold text-[var(--color-brand)]' : 'text-muted'
+        ]"
+      >
+        <i :class="['pi', item.icon, 'text-xl']"></i>
+        {{ item.label }}
+      </RouterLink>
+    </div>
   </nav>
 </template>
 

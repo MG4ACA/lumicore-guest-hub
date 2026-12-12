@@ -5,7 +5,7 @@ const router = createRouter({
   routes: [
     {
       path: '/',
-      redirect: '/p/demo-property',
+      redirect: '/p/lagoon-nest',
     },
     {
       path: '/p/:slug',
@@ -19,9 +19,10 @@ const router = createRouter({
     },
     {
       path: '/:pathMatch(.*)*',
-      redirect: '/p/demo-property',
+      redirect: '/p/lagoon-nest',
     },
   ],
 });
 
 export default router;
+

@@ -1,0 +1,23 @@
+# Lumicore Guest Hub: project rules
+
+Mobile-first guest page for small hotels and villas, opened by QR code.
+Stack: Vue 3 (<script setup lang="ts">), TypeScript, Vite, Tailwind CSS v4, Vue Router, Pinia, PrimeVue (admin only), Supabase (later).
+
+## Rules
+- Do ONLY the current task file. Do not start the next one.
+- Guest pages use Tailwind only, never PrimeVue components.
+- No new packages unless the task names them.
+- No `any`. All property data is typed by src/types/property.ts.
+- Pages never hardcode property content; it comes from src/services/property.service.ts.
+- Design for 360-430px wide first. On desktop, centre a max-w-md column.
+- Tap targets at least 44px. Images have alt text and loading="lazy" (except the cover).
+- Do not add Supabase, login or dashboard code yet.
+
+## Theme
+Background #F8F6F0, surface #FFFFFF, ink #23291F, muted #6B7064, brand (leaf green) #2F5D45,
+accent (terracotta) #A9552F, sand #E8DFCF. Headings: Fraunces. Body: Inter.
+Rounded-2xl cards, soft shadows, generous spacing. No gradients except a dark overlay on photos.
+
+## Done means
+`npm run build` passes with no errors. Then list the files you changed and stop.
+Do not commit; the user commits after checking.

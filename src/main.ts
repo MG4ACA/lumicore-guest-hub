@@ -1,3 +1,5 @@
+import '@fontsource-variable/fraunces';
+import '@fontsource-variable/inter';
 import Aura from '@primeuix/themes/aura';
 import { createPinia } from 'pinia';
 import PrimeVue from 'primevue/config';
@@ -23,3 +25,4 @@ app.use(PrimeVue, {
 });
 
 app.mount('#app');
+

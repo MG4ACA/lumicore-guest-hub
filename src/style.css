@@ -1,9 +1,22 @@
 @import 'tailwindcss';
 
+@theme {
+  --color-cream: #f8f6f0;
+  --color-surface: #ffffff;
+  --color-ink: #23291f;
+  --color-muted: #6b7064;
+  --color-brand: #2f5d45;
+  --color-accent: #a9552f;
+  --color-sand: #e8dfcf;
+
+  --font-display: 'Fraunces Variable', serif;
+  --font-sans: 'Inter Variable', sans-serif;
+}
+
 :root {
-  font-family: Inter, system-ui, sans-serif;
-  color: #292e29;
-  background: #f8f8f4;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: var(--color-cream);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -31,3 +44,4 @@ a {
   color: inherit;
   text-decoration: none;
 }
+

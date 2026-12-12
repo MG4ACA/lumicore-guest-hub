@@ -9,8 +9,14 @@ const router = createRouter({
     },
     {
       path: '/p/:slug',
-      name: 'guest',
-      component: () => import('../views/GuestView.vue'),
+      component: () => import('../layouts/GuestLayout.vue'),
+      children: [
+        { path: '', name: 'welcome', component: () => import('../views/guest/WelcomeView.vue') },
+        { path: 'essentials', name: 'essentials', component: () => import('../views/guest/EssentialsView.vue') },
+        { path: 'services', name: 'services', component: () => import('../views/guest/ServicesView.vue') },
+        { path: 'explore', name: 'explore', component: () => import('../views/guest/ExploreView.vue') },
+        { path: 'contact', name: 'contact', component: () => import('../views/guest/ContactView.vue') },
+      ],
     },
     {
       path: '/admin',

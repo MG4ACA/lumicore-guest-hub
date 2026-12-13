@@ -3,7 +3,7 @@ export interface Service {
   name: string;
   description: string;
   priceNote: string;
-  image: string;
+  image?: string;
 }
 
 export interface Place {

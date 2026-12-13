@@ -1,5 +1,5 @@
 <template>
-  <div v-if="property" class="px-6 py-8">
+  <main v-if="property" class="px-6 py-8">
     <h2 class="font-display text-2xl text-ink">Essentials</h2>
 
     <div class="mt-6 flex flex-col gap-4">
@@ -46,7 +46,7 @@
         </ul>
       </div>
     </div>
-  </div>
+  </main>
 </template>
 
 <script setup lang="ts">

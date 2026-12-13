@@ -4,7 +4,7 @@
   --color-cream: #f8f6f0;
   --color-surface: #ffffff;
   --color-ink: #23291f;
-  --color-muted: #6b7064;
+  --color-muted: #575c51;
   --color-brand: #2f5d45;
   --color-accent: #a9552f;
   --color-sand: #e8dfcf;
@@ -44,5 +44,75 @@
   a {
     color: inherit;
     text-decoration: none;
+  }
+}
+
+/* Subtle motion; off for phones set to reduce motion */
+@media (prefers-reduced-motion: no-preference) {
+  main > * {
+    animation: rise 0.4s ease-out backwards;
+  }
+  main > *:nth-child(2) {
+    animation-delay: 0.06s;
+  }
+  main > *:nth-child(3) {
+    animation-delay: 0.12s;
+  }
+  main > *:nth-child(4) {
+    animation-delay: 0.18s;
+  }
+  main > *:nth-child(n + 5) {
+    animation-delay: 0.24s;
+  }
+
+  /* cover photo slowly settles */
+  *:has(> img:not([loading='lazy'])) {
+    overflow: hidden;
+  }
+  main img:not([loading='lazy']) {
+    animation: settle 1.6s ease-out backwards;
+  }
+
+  button,
+  a {
+    transition:
+      scale 0.15s ease,
+      background-color 0.2s,
+      color 0.2s;
+  }
+  button:active:not(:disabled),
+  a:active {
+    scale: 0.97;
+  }
+
+  /* request form and driver card */
+  div:has(> [role='dialog']) {
+    animation: fade 0.2s ease-out;
+  }
+  [role='dialog'] {
+    animation: sheet 0.3s ease-out;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 10px;
+  }
+}
+@keyframes settle {
+  from {
+    scale: 1.08;
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes sheet {
+  from {
+    opacity: 0;
+    translate: 0 40px;
   }
 }

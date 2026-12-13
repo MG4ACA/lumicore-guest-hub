@@ -1,5 +1,5 @@
 <template>
-  <div v-if="property" class="px-6 py-8 pb-24">
+  <main v-if="property" class="px-6 py-8 pb-24">
     <h2 class="font-display text-2xl text-ink">Explore</h2>
 
     <div class="mt-4 flex flex-wrap gap-2" role="group" aria-label="Category filter">
@@ -25,8 +25,10 @@
         :key="place.id"
         class="rounded-2xl bg-surface overflow-hidden shadow-sm"
       >
-          <SmartImage :src="place.image" :alt="`Illustrative image: ${place.name}`" loading="lazy" class="h-48 w-full" />
-          <span class="absolute bottom-2 right-2 rounded bg-black/60 px-2 py-1 text-[10px] text-white">Illustrative image</span>
+          <div class="relative aspect-[4/3] w-full overflow-hidden">
+            <SmartImage :src="place.image" :alt="`Illustrative image: ${place.name}`" loading="lazy" class="h-full w-full object-cover" />
+            <span class="absolute bottom-2 right-2 rounded bg-black/60 px-2 py-1 text-[10px] text-white">Illustrative image</span>
+          </div>
         <div class="p-4">
           <div class="flex items-center justify-between">
             <h3 class="font-semibold text-ink">{{ place.name }}</h3>
@@ -44,7 +46,7 @@
         </div>
       </div>
     </div>
-  </div>
+  </main>
 </template>
 
 <script setup lang="ts">

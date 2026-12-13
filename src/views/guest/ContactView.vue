@@ -58,8 +58,9 @@ onUnmounted(() => window.removeEventListener('keydown', onKey));
       rel="noopener"
       class="block rounded-full border border-sand py-4 text-center font-medium"
     >
-      Review us on Google
+      <i class="pi pi-star mr-2" /> Review us on Google
     </a>
+    <p v-if="property.reviewUrl" class="text-center text-xs text-muted">Demo: opens Lumicore Labs</p>
 
     <section class="rounded-2xl bg-surface p-4 shadow-sm">
       <h2 class="mb-2 font-medium">Emergency Numbers</h2>

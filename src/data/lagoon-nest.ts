@@ -34,7 +34,7 @@ export const lagoonNest: Property = {
       id: 'breakfast-extra',
       name: 'Extra Breakfast',
       description: 'Traditional Sri Lankan or continental breakfast prepared fresh on order.',
-      priceNote: 'From LKR 1,500 (sample)',
+      priceNote: 'From LKR 1,500',
       image: '/images/lagoon-nest/breakfast-extra.jpg',
     },
     {
@@ -42,14 +42,14 @@ export const lagoonNest: Property = {
       name: 'Lagoon Dinner',
       description:
         'Home-cooked coastal seafood curry and seasonal specialties served under the stars.',
-      priceNote: 'From LKR 3,000 (sample)',
+      priceNote: 'From LKR 3,000',
       image: '/images/lagoon-nest/dinner.jpg',
     },
     {
       id: 'laundry',
       name: 'Laundry Service',
       description: 'Same-day washing, drying, and folding service for your clothes.',
-      priceNote: 'From LKR 1,200 (sample)',
+      priceNote: 'From LKR 1,200',
       image: '/images/lagoon-nest/laundry.jpg',
     },
     {
@@ -57,7 +57,7 @@ export const lagoonNest: Property = {
       name: 'Airport Transfer',
       description:
         'Comfortable air-conditioned private transfer to or from Bandaranaike International Airport.',
-      priceNote: 'From LKR 4,500 (sample)',
+      priceNote: 'From LKR 4,500',
       image: '/images/lagoon-nest/airport.jpg',
     },
     {
@@ -65,8 +65,14 @@ export const lagoonNest: Property = {
       name: 'Lagoon Boat Tour',
       description:
         'A serene boat safari exploring local mangroves, birdlife, and coastal waterways.',
-      priceNote: 'From LKR 5,000 (sample)',
+      priceNote: 'From LKR 5,000',
       image: '/images/lagoon-nest/lagoon-tour.jpg',
+    },
+    {
+      id: 'late-checkout',
+      name: 'Late Check-out',
+      description: 'Subject to availability',
+      priceNote: 'Upon request',
     },
   ],
   places: [

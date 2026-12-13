@@ -5,7 +5,7 @@
         v-for="item in navItems"
         :key="item.path"
         :to="{ path: `/p/${property?.slug}/${item.path}`, query: route.query }"
-        class="flex flex-col items-center gap-1 rounded-2xl px-3 py-2 text-[10px] font-medium transition-colors outline-none focus-visible:ring-2 focus-visible:ring-brand"
+        class="flex flex-col items-center gap-1 rounded-2xl px-3 py-2 text-[12px] font-medium transition-colors outline-none focus-visible:ring-2 focus-visible:ring-brand"
         :class="[
           isActive(item.path) ? 'font-bold text-[var(--color-brand)]' : 'text-muted'
         ]"

@@ -1,5 +1,5 @@
 <template>
-  <div v-if="property" class="flex flex-col gap-4 pb-8">
+  <main v-if="property" class="flex flex-col gap-4 pb-8">
     <div class="relative h-[42svh] min-h-[260px] max-h-[380px] w-full">
       <SmartImage :src="property.cover" :alt="property.name" container-class="h-full w-full" loading="eager" />
       <div class="absolute inset-0 bg-black/40" />
@@ -48,7 +48,7 @@
         </a>
       </div>
     </div>
-  </div>
+  </main>
 </template>
 
 <script setup lang="ts">
